@@ -1,0 +1,7 @@
+high_school = float(input("Enter your high school average: "))
+capabilities = float(input("Enter your capabilities exam grade: "))
+achievement = float(input("Enter your achievement exam grade: "))
+
+weighted = (high_school * 0.3) + (capabilities * 0.3) + (achievement * 0.4)
+
+print(f"Weighted average: {weighted:.2f}")
